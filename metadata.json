@@ -1,0 +1,6 @@
+{
+  "name": "MangaMotion Studio",
+  "description": "Web-based motion comic production studio transforming manga and illustrated stories into narrated cinematic videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
